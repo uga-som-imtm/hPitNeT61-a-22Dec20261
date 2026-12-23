@@ -1,0 +1,206 @@
+{
+  "Images": [
+    {
+      "Name": "i0",
+      "Description": "",
+      "Path": "images/hPitNeT61-a-22Dec20261",
+      "Width": 5763,
+      "Height": 13331,
+      "MaxLevel": 4
+    }
+  ],
+  "Header": "",
+  "Rotation": 0,
+  "Layout": {
+    "Grid": [
+      [
+        "i0"
+      ]
+    ]
+  },
+ "Stories": [
+    {
+      "Name": "",
+      "Description": "",
+      "Waypoints": [
+      {
+        "Name": "Overview",
+        "Description": "",
+        "Arrows": [],
+        "Overlays": [],
+        "Group": "Overview",
+        "Masks": [],
+        "ActiveMasks": [],
+        "Zoom": 1,
+        "Pan": [
+          0.5,
+          0.5
+        ],
+        "Lensing": {
+          "Group": "H&E",
+          "Rad": 150
+        }
+      }
+    ]
+    }
+  ],
+  "Channels": [
+    {
+      "Rendered": false,
+      "Name": "Hoechst",
+      "Path": "Hoechst_0__Hoechst"
+    },
+    {
+      "Rendered": false,
+      "Name": "AF1",
+      "Path": "AF1_1__AF1"
+    },
+    {
+      "Rendered": false,
+      "Name": "SF1",
+      "Path": "SF1_11__SF1"
+    },
+    {
+      "Rendered": false,
+      "Name": "TBX19",
+      "Path": "TBX19_12__TBX19"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD44v9",
+      "Path": "CD44v9_14__CD44v9"
+    },
+    {
+      "Rendered": false,
+      "Name": "gH2AX",
+      "Path": "gH2AX_4__gH2AX"
+    },
+    {
+      "Rendered": false,
+      "Name": "SOX2",
+      "Path": "SOX2_17__SOX2"
+    },
+    {
+      "Rendered": false,
+      "Name": "PIT1",
+      "Path": "PIT1_10__PIT1"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD163",
+      "Path": "CD163_2__CD163"
+    },
+    {
+      "Rendered": false,
+      "Name": "PAX7",
+      "Path": "PAX7_13__PAX7"
+    },
+    {
+      "Rendered": false,
+      "Name": "GATA3",
+      "Path": "GATA3_16__GATA3"
+    },
+    {
+      "Rendered": false,
+      "Name": "ACTH",
+      "Path": "ACTH_15__ACTH"
+    },
+    {
+      "Rendered": false,
+      "Name": "FAP",
+      "Path": "FAP_9__FAP"
+    },
+    {
+      "Rendered": false,
+      "Name": "CD11b",
+      "Path": "CD11b_3__CD11b"
+    },
+    {
+      "Rendered": false,
+      "Name": "GFAP",
+      "Path": "GFAP_18__GFAP"
+    },
+    {
+        "Rendered": true,
+        "Name": "H&E",
+        "Path": "HE-0_0__HE"
+    }
+  ],
+  "Masks": [],
+  "Groups": [
+    {
+      "Name": "Overview",
+      "Colors": [
+        "ffffff",
+        "ff0000",
+        "0000ff",
+        "00ffff",
+        "00ff00",
+        "ffff00",
+        "f5b907",
+        "41ea67",
+        "ff0000",
+        "ff00ff",
+        "2d6968",
+        "ff0093",
+        "0090ff",
+        "78771b",
+        "f4cc80"
+      ],
+      "Channels": [
+        "Hoechst",
+        "AF1",
+        "SF1",
+        "TBX19",
+        "CD44v9",
+        "gH2AX",
+        "SOX2",
+        "PIT1",
+        "CD163",
+        "PAX7",
+        "GATA3",
+        "ACTH",
+        "FAP",
+        "CD11b",
+        "GFAP"
+      ],
+      "Descriptions": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+        "Name":"H&E",
+        "Colors": [
+            "000000"
+        ],
+        "Channels": [
+            "H&E"
+        ],
+        "Descriptions": [
+            ""
+        ]
+      }
+  ],
+  "PixelsPerMicron": 3.0769230769230766,
+  "FirstViewport": {
+    "Pan": [
+      0.21615032630710374,
+      0.5
+    ],
+    "Zoom": 0.7222678718159408
+  }
+}
